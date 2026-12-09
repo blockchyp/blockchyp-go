@@ -153,7 +153,7 @@ an apiKey, bearerToken, and signingKey.
 
 You can always pass these in on the command line if you want, like this...
 ```
-$ ./blockchyp -test -apiKey=ZDSMMZLGRPBPRTJUBTAFBYZ33Q -bearerToken=ZLBW5NR4U5PKD5PNP3ZP3OZS5U -signingKey=9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947 -type=charge -terminal="Test Terminal" -amount="25.55"
+$ ./blockchyp -test -apiKey=YOUR_API_KEY -bearerToken=YOUR_BEARER_TOKEN -signingKey=YOUR_SIGNING_KEY -type=charge -terminal="Test Terminal" -amount="25.55"
 
 ```
 
@@ -166,9 +166,9 @@ A typical `blockchyp.json` file looks like this:
 
 ```
 {
-  "apiKey":"ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-  "bearerToken":"ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-  "signingKey":"9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+  "apiKey":"YOUR_API_KEY",
+  "bearerToken":"YOUR_BEARER_TOKEN",
+  "signingKey":"YOUR_SIGNING_KEY",
   "routeCacheTTL": 60,   //optional
   "gatewayTimeout": 20,  //optional
   "terminalTimeout": 2   //optional
@@ -228,11 +228,11 @@ $ ./blockchyp -test -type=charge -terminal="Test Terminal" -amount="25.55" -out=
 | `-gateway`       | Used to override gateway host name.                 | `-gateway=https://api.blockchyp.com`       |
 | `-testGateway`   | Used to override the test gateway host name.        | `-testGateway=https://test.blockchyp.com`  |
 | `-manual`        | Enter card information manually.                    | `-manual`                                  |
-| `-apiKey`        | Used to override the API Key.                       | `-apiKey=ZDSMMZLGRPBPRTJUBTAFBYZ33Q`       |
-| `-bearerToken`   | Used to override the bearer token.                  | `-bearerToken=ZLBW5NR4U5PKD5PNP3ZP3OZS5U`  |
-| `-signingKey`    | Used to override the signing key.                   | `-signingKey=9c6a5e8e763df1c9256e3d72..`   |
+| `-apiKey`        | Used to override the API Key.                       | `-apiKey=YOUR_API_KEY`       |
+| `-bearerToken`   | Used to override the bearer token.                  | `-bearerToken=YOUR_BEARER_TOKEN`  |
+| `-signingKey`    | Used to override the signing key.                   | `-signingKey=YOUR_SIGNING_KEY`   |
 | `-terminal`      | Name of the terminal for terminal transactions.     | `-terminal="Cashier #1"`                   |
-| `-token`         | Token for token based transactions.                 | `-token=ZLBW5NR4U5PKD5PNP3ZP3OZS5U`        |
+| `-token`         | Token for token based transactions.                 | `-token=YOUR_BEARER_TOKEN`        |
 | `-amount`        | Amount to authorize for the transaction.            | `-amount=50.00`                            |
 | `-promptForTip`  | If set, the terminal will prompt the customer for a tip.  | `-promptForTip`                      |
 | `-message`       | Message to be displayed on the terminal.            |  `-message="Would you like to join our mailing list?"` |

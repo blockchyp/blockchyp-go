@@ -50,9 +50,9 @@ import (
 func main() {
 
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     client := blockchyp.NewClient(creds)
@@ -180,9 +180,9 @@ import (
 func chargeExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -271,9 +271,9 @@ import (
 func preauthExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -335,9 +335,9 @@ import (
 func captureExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -440,9 +440,9 @@ import (
 func refundExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -506,9 +506,9 @@ import (
 func voidExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -580,9 +580,9 @@ import (
 func cardMetadataExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -655,9 +655,9 @@ import (
 func reverseExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -758,9 +758,9 @@ import (
 func giftActivateExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -839,9 +839,9 @@ import (
 func balanceExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -901,9 +901,9 @@ import (
 func closeBatchExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1048,9 +1048,9 @@ import (
 func sendPaymentLinkExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1127,9 +1127,9 @@ import (
 func resendPaymentLinkExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1181,9 +1181,9 @@ import (
 func cancelPaymentLinkExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1245,9 +1245,9 @@ import (
 func paymentLinkStatusExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1304,9 +1304,9 @@ import (
 func transactionStatusExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1362,9 +1362,9 @@ import (
 func cashDiscountExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1438,9 +1438,9 @@ import (
 func batchHistoryExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1499,9 +1499,9 @@ import (
 func batchDetailsExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1597,9 +1597,9 @@ import (
 func transactionHistoryExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1654,9 +1654,9 @@ import (
 func listQueuedTransactionsExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1710,9 +1710,9 @@ import (
 func deleteQueuedTransactionExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1784,9 +1784,9 @@ import (
 func pingExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1843,9 +1843,9 @@ import (
 func locateExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1899,9 +1899,9 @@ import (
 func clearExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -1986,9 +1986,9 @@ import (
 func terminalStatusExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2057,9 +2057,9 @@ import (
 func captureSignatureExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2135,9 +2135,9 @@ import (
 func newTransactionDisplayExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2235,9 +2235,9 @@ import (
 func updateTransactionDisplayExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2311,9 +2311,9 @@ import (
 func messageExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2378,9 +2378,9 @@ import (
 func booleanPromptExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2456,9 +2456,9 @@ import (
 func textPromptExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2517,9 +2517,9 @@ import (
 func terminalsExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2572,9 +2572,9 @@ import (
 func deactivateTerminalExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2636,9 +2636,9 @@ import (
 func activateTerminalExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2691,9 +2691,9 @@ import (
 func rebootExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2803,9 +2803,9 @@ import (
 func termsAndConditionsExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2876,9 +2876,9 @@ import (
 func tcTemplatesExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2928,9 +2928,9 @@ import (
 func tcTemplateExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -2990,9 +2990,9 @@ import (
 func tcUpdateTemplateExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3050,9 +3050,9 @@ import (
 func tcDeleteTemplateExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3114,9 +3114,9 @@ import (
 func tcLogExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3171,9 +3171,9 @@ import (
 func tcEntryExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3251,9 +3251,9 @@ import (
 func enrollExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3312,9 +3312,9 @@ import (
 func tokenMetadataExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3367,9 +3367,9 @@ import (
 func linkTokenExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3425,9 +3425,9 @@ import (
 func unlinkTokenExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3480,9 +3480,9 @@ import (
 func updateTokenExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3537,9 +3537,9 @@ import (
 func deleteTokenExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3627,9 +3627,9 @@ import (
 func updateCustomerExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3692,9 +3692,9 @@ import (
 func customerExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3749,9 +3749,9 @@ import (
 func customerSearchExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3803,9 +3803,9 @@ import (
 func deleteCustomerExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3873,9 +3873,9 @@ import (
 func surveyQuestionsExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3925,9 +3925,9 @@ import (
 func surveyQuestionExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -3988,9 +3988,9 @@ import (
 func updateSurveyQuestionExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4046,9 +4046,9 @@ import (
 func deleteSurveyQuestionExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4112,9 +4112,9 @@ import (
 func surveyResultsExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4206,9 +4206,9 @@ import (
 func mediaExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4290,9 +4290,9 @@ import (
 func uploadMediaExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4357,9 +4357,9 @@ import (
 func uploadStatusExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4413,9 +4413,9 @@ import (
 func mediaAssetExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4468,9 +4468,9 @@ import (
 func deleteMediaAssetExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4524,9 +4524,9 @@ import (
 func slideShowsExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4579,9 +4579,9 @@ import (
 func slideShowExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4640,9 +4640,9 @@ import (
 func updateSlideShowExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4700,9 +4700,9 @@ import (
 func deleteSlideShowExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4763,9 +4763,9 @@ import (
 func terminalBrandingExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4878,9 +4878,9 @@ import (
 func updateBrandingAssetExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -4944,9 +4944,9 @@ import (
 func deleteBrandingAssetExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5075,9 +5075,9 @@ import (
 func merchantProfileExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5133,9 +5133,9 @@ import (
 func getMerchantsExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5250,9 +5250,9 @@ import (
 func updateMerchantExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5313,9 +5313,9 @@ import (
 func merchantUsersExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5374,9 +5374,9 @@ import (
 func inviteMerchantUserExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5432,9 +5432,9 @@ import (
 func addGatewayMerchantExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5492,9 +5492,9 @@ import (
 func addTestMerchantExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5547,9 +5547,9 @@ import (
 func deleteTestMerchantExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5637,9 +5637,9 @@ import (
 func pricingPolicyExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5694,9 +5694,9 @@ import (
 func partnerStatementsExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5750,9 +5750,9 @@ import (
 func partnerStatementDetailExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5807,9 +5807,9 @@ import (
 func merchantInvoicesExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5865,9 +5865,9 @@ import (
 func merchantInvoiceDetailExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5919,9 +5919,9 @@ import (
 func partnerCommissionBreakdownExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -5979,9 +5979,9 @@ import (
 func merchantCredentialGenerationExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -6046,9 +6046,9 @@ import (
 func submitApplicationExample() {
     // sample credentials
     creds := blockchyp.APICredentials{
-        APIKey:      "ZDSMMZLGRPBPRTJUBTAFBYZ33Q",
-        BearerToken: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U",
-        SigningKey:  "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947",
+        APIKey:      "YOUR_API_KEY",
+        BearerToken: "YOUR_BEARER_TOKEN",
+        SigningKey:  "YOUR_SIGNING_KEY",
     }
 
     // instantiate the client
@@ -6087,9 +6087,9 @@ shown in the example below.
 {
  "gatewayHost": "https://api.blockchyp.com",
  "testGatewayHost": "https://test.blockchyp.com",
- "apiKey": "PZZNEFK7HFULCB3HTLA7HRQDJU",
- "bearerToken": "QUJCHIKNXOMSPGQ4QLT2UJX5DI",
- "signingKey": "f88a72d8bc0965f193abc7006bbffa240663c10e4d1dc3ba2f81e0ca10d359f5"
+ "apiKey": "YOUR_API_KEY",
+ "bearerToken": "YOUR_BEARER_TOKEN",
+ "signingKey": "YOUR_SIGNING_KEY"
 }
 ```
 
